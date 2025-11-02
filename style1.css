@@ -1,0 +1,100 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url('./assets/b2.gif') no-repeat center center fixed;
+  background-size: cover;
+}
+
+.center {
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.9); /* Semi-transparent background */
+  padding: 40px 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  max-width: 400px;
+  width: 90%;
+}
+
+.logo img {
+  width: 200px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 28px;
+  color: #000000;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 16px;
+  color: #707070;
+  margin-bottom: 25px;
+}
+
+.cta {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #0c01ac;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 50px;
+  font-weight: 500;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.cta:hover {
+  background-color: #4134fa;
+  transform: translateY(-2px);
+}
+
+.socials {
+  margin-top: 25px;
+}
+
+.socials a {
+  margin: 0 10px;
+  display: inline-block;
+}
+
+.socials img {
+  width: 35px;
+  height: 35px;
+  transition: transform 0.3s;
+}
+
+.socials img:hover {
+  transform: scale(1.1);
+}
+
+/* Responsive for smaller screens */
+@media (max-width: 500px) {
+  .center {
+    padding: 30px 20px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+
+  .logo img {
+    width: 80px;
+  }
+}
